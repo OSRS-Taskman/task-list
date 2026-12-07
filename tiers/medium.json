@@ -2617,9 +2617,7 @@
 			"displayItemId": 30044,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					21061, 21064, 21067, 21070, 21073, 21076
-				],
+				"itemIds": [ 21061, 21064, 21067, 21070, 21073, 21076 ],
 				"count": 6
 			}
 		},
@@ -2633,10 +2631,8 @@
 			"displayItemId": 30044,
 			"verification": {
 				"method": "collection-log",
-				"itemIds": [
-					30045, 30048, 30051, 30054, 30057, 30060
-				],
-				"count": 12
+				"itemIds": [ 30045, 30048, 30051, 30054, 30057, 30060 ],
+				"count": 6
 			}
 		},
 		{
